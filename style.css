@@ -1,0 +1,617 @@
+*{
+    margin:0px;
+    padding:0px;
+    font-family:sans-serif;
+    background-color: #071124;
+}
+
+.container{
+    margin-top:48px;
+    background-color: #071124; 
+    padding:28px;
+    border-radius:20px;
+    border:2px solid black;
+    margin-left:28px;
+    margin-right:28px;
+}
+
+.smallerContainer{
+    border-radius:10px; 
+}
+
+.Navbar{
+    display:flex;
+    background-color:#071124;
+    margin-bottom:26px;
+    height:56px;
+    /* width:1180px; */
+    width:auto;
+    border:2px solid black;
+    gap:372px; 
+    transition: width 4s, height 4s, background-color 4s,border-color 4s;
+}
+
+.Navbar:hover{
+    height: 100px;
+    border-color: white;
+}
+
+.NavbarleftSide{
+    height:56px;
+    width:340px;
+    /* display:flex;
+    align-items:center; */
+}
+.NavbarleftSideContent{
+    height:56px;
+    width:340px;
+    display:flex;
+    align-items:center;
+}
+
+
+.Skills span{
+    color:#A5B4FC;
+}
+
+.NavbarleftSideContent{
+    height:56px;
+    width:340px;
+    display:flex;
+    align-items:center;
+}
+.logo{
+    color:white;
+    background-color: #6366F0;
+    border-radius:10px;
+    height:56px;
+    width:56px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-size: large;
+    font-weight: bolder;
+}
+.NameAndSkill{
+    display:flex;
+    flex-direction:column;
+    margin-left:10px;
+}
+.Name{
+    /* margin-left:10px; */
+    color:white;
+    font-size:18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    /* justify-content:center; */
+    height:21px;
+    width:266px;
+}
+
+span{
+    color:#5b6a83;
+    font-size: small;
+}
+
+.NavbarRightSide{
+    color:#667387;
+    /* width: 333px; */
+    width:auto;
+    height:56px;
+}
+
+
+.NavbarRightSideContent{
+    display:flex;
+    align-items:center;
+    justify-content: space-evenly;
+    color:#667387;
+    width: 333px;
+    height:56px;
+}
+.NavbarRightSideContent div{
+    color:#A5B4FC;
+}
+.NavbarRightSideContent a{
+    color:#A5B4FC;
+    text-decoration:none;
+}
+
+.MainContent{
+    display:flex;
+    justify-content:space-between;
+}
+
+.leftSideContent{
+    display:flex;
+    flex-direction:column;
+    align-items:center;   
+}
+
+.leftside1stContent{
+    border: 2px solid black;
+    background-color: #111827;
+    /* width:  636.77px; */
+    width:auto;
+    height: 908.51px;
+    border-radius: 10px;
+    padding:20px;
+    transition: padding 4s;
+}
+
+.leftside1stContent:hover{
+    padding: 0px;
+}
+
+.leftside1stContentFinal{  
+    width:  594.77px;
+    height: 868.51px;
+    border-radius: 10px; 
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.leftside1stContentFinal p{
+    color:#6366F1;
+    font-size:19.08px;
+    font-weight:bold;
+}
+.leftside1stContentFinal h1{
+    width:595px;
+    height:67px;
+    color:#E5E7EB;
+}
+
+.project1 img{
+    width:289.53px;
+    height:140px;
+    margin-bottom:10px;
+}
+
+.project2 img{
+    width:289.53px;
+    height: 140px;
+    margin-bottom:10px;
+}
+
+.Project1Name{
+    margin-bottom:10px;
+}
+
+.Project2Name{
+    margin-bottom:10px;
+    color:white;
+}
+
+.SkillsPresentInMainContent {
+    width:   595.54px;
+    height:  32.31px;
+    margin-bottom:6px;
+    display:flex;
+    color: #A4B5FC;
+    /* margin-top:10px; */
+    /* justify-content: space-evenly; */
+}
+
+
+.Skill1{
+    height: 32.31px;
+    width:fit-content;
+    /* border:0.615px solid #FFFFFF14; */
+    display:flex;
+    align-items: center; 
+    background-color: #FFFFFF14;
+    border-radius:10px;
+   padding:3px 5px;
+}
+
+.Skill2{
+    height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center;
+    margin:auto;
+    background-color: #FFFFFF14;
+    border-radius:10px;
+     padding:3px 5px;
+}
+
+.Skill3{
+    height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center;
+    margin:auto;
+    background-color: #FFFFFF14;
+    border-radius:10px;
+   padding:3px 5px;
+}
+.Skill4{
+    height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center;
+    margin:auto;
+    background-color: #FFFFFF14;
+    border-radius:10px;
+    padding:3px 5px;
+}
+.Skill5{
+    height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center;
+    margin:auto;
+    background-color: #FFFFFF14;
+    border-radius:10px;
+     padding:3px 5px;
+}
+.Skill6{
+    height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center;
+    margin:auto;
+    background-color: #FFFFFF14;
+    border-radius:10px;
+    padding:3px 5px;
+}
+.Skill7{
+    height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center;
+    margin:auto;
+    background-color: #FFFFFF14;
+    border-radius:10px;
+    padding:3px 5px;
+}
+
+
+.Intro{
+    color:White;
+    margin:12px 0px 6px 0px;
+}
+
+.FeaturedProjects{
+    margin-top:10px;
+    color:white;
+    font:x-large;
+}
+
+.ProjectsContainer{
+    width:597.5px;
+    height:474.31px;
+    display:flex;
+    justify-content:space-between;
+} 
+
+.project1{
+    width:  289.54px;
+    height: 236.62px;
+}
+
+.project2{
+    width:  289.54px;
+    height: 236.62px;    
+}
+
+.rightsideContent1{
+    height:646.05px;         
+    /* width:380px; */
+    width:auto;
+    border: 2px solid black; 
+    border-radius: 10px;
+    padding:20px; 
+    background-color: #111827; 
+    transition: padding 4s;
+}
+.rightsideContent1:hover{
+    padding:0px;
+}                                      
+.rightsideContent1Final{ 
+    height:606.05px; 
+    width:340px;                 
+    border: 2px solid black;
+    color:white;
+}
+
+.rightsideContent1Final img{
+    width:341px;
+    height:220px;
+}
+
+
+
+.AboutSection{
+   width:338px;
+   height:28.08px;
+   color:#A5B4FC;
+   margin:10px 0px 8px;   
+   font-weight:bold;
+    font-size:larger;             
+}
+
+.AboutMePara{
+    width:338.77px;
+    height: 96px;
+    margin:16px 0px;
+    font-size:16px;
+    /* font-weight:lighter; */
+    color:#A5B4FC;   
+}
+
+
+
+.Project1Name{
+    color:white;
+}
+.project2Name{
+    color:white;
+}
+
+
+.AboutSkills{
+    display:flex;
+    width:338px;
+    height:81px;
+    flex-wrap: wrap;
+    color:#A4B5FC;
+    gap:5px;
+}
+
+.AboutSkill1{
+    height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center; 
+    background-color: #FFFFFF14;
+    border-radius:10px;
+   padding:3px 5px;
+}
+
+.AboutSkill2{
+     height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center; 
+    background-color: #FFFFFF14;
+    border-radius:10px;
+   padding:3px 5px;
+}
+
+.AboutSkill3{
+     height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center; 
+    background-color: #FFFFFF14;
+    border-radius:10px;
+   padding:3px 5px;
+}
+
+.AboutSkill4{
+     height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center; 
+    background-color: #FFFFFF14;
+    border-radius:10px;
+   padding:3px 5px;
+}
+
+.AboutSkill5{
+     height: 32.31px;
+    width:fit-content;
+    display:flex;
+    align-items: center; 
+    background-color: #FFFFFF14;
+    border-radius:10px;
+   padding:3px 5px;
+}
+
+.AboutSkill6{
+     height: 32.31px;
+    width:fit-content;
+    /* border:0.615px solid #FFFFFF14; */
+    display:flex;
+    align-items: center; 
+    background-color: #FFFFFF14;
+    border-radius:10px;
+   padding:3px 5px;
+}
+
+.AboutSkill7{
+   height: 32.31px;
+   width:fit-content;
+   display:flex;
+   align-items: center; 
+   background-color: #FFFFFF14;
+   border-radius:10px;
+   padding:3px 5px;
+}
+
+.ContactHeading{
+    margin:12px 0px 21.28px;
+    color:#A5B4FC;
+    font-size: larger;
+    font-weight: bolder;
+}
+
+.ContactContent{
+    color: #A4B5FC;
+}
+
+.ProfessionalAccounts{
+    display:flex;
+    margin-top:10px;
+    color:#A4B5FC;
+    gap:5px;
+}
+
+.GithubAccountLink a{
+    color:#A5B4FC;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.LinkedInAccountLink a{
+    color:#A5B4FC;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:bolder;
+}
+
+.rightsideContent2{
+    height: auto;
+    /* width: 380px; */
+     width:auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #111827;
+    display: flex;
+    /* border:2px solid blue;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center; */
+    transition: padding 4s;
+}
+
+.rightsideContent2:hover{
+    padding:0px;
+}
+
+.rightsideContent2Final{
+    display: flex;
+    flex-direction: column;
+    /* gap: 12px; */
+    width: 100%;
+    height:276.807px;
+    /* justify-content: space-evenly; */
+}
+
+
+
+
+.HelloContent{
+    text-decoration: none;
+    margin:18.720px 0px;
+    color:white;
+}
+.NameClass{ 
+    height:16px;
+    border:0.615px solid black;
+    padding:10px;
+    display:flex;
+    align-items:center;
+}
+
+.Name_Input{
+    height:16px;
+    width:100%
+}
+
+.EmailClass{
+    height:16px;
+    border:0.615px solid black;
+    padding:10px;
+    display:flex;
+    align-items:center;
+}
+
+.Email_Input{
+    height:16px;
+    width:100%
+}
+
+.MessageClass{
+    height: 61.538px;
+    border:0.615px solid black;
+    padding:10px;
+    display:flex;
+    align-items:center;
+}
+
+.Message_Input{
+    height:61.538px;
+    width:100%
+}
+
+.SendMessageContainer{
+    height:16px;
+    padding:10px 14px 10px 14px;
+    display:flex;
+    align-items:center;
+    background-color: #6366F0;
+}
+
+.Send_Message{
+    height:16px;
+    width:100%;
+    color:white;
+    background-color: #6366F0;
+}
+
+
+input {
+    border: none;
+    outline: none;
+    background: transparent; 
+    color: white; 
+}
+input:focus {
+    border: none;
+    outline: none;
+}
+
+.Send_Message{
+    border: 1px solid white;
+}
+.Send_Message:focus{
+
+    outline:none;
+    border:2px solid white; 
+}
+
+
+
+
+.Projects a:hover{
+    color: Blue;
+    font-weight: bolder;
+    
+}
+
+.About a:hover{
+    color: Blue;
+    font-weight: bolder;
+
+}
+
+.Contact a:hover{
+    color: Blue;
+    font-weight: bolder;
+
+}
+
+.GithubAccountLink a:hover{
+    color: Blue;
+    font-weight: bolder;
+}
+
+
+.LinkedInAccountLink a:hover{
+    color: Blue;
+    font-weight: bolder;
+} 
+
+.Send_Message:hover{
+    border:2px solid blue;
+}
+
